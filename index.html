@@ -3,20 +3,54 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>To Do list Yuni Apps</title>
-    <link rel="stylecheet" href="scc\style.css">
+    <title>ToDo List Yuni Apps</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     
 </head>
 <body>
 
     <header>
-        <h1>To Do list Yuni Apps</h1>
+        <h1 class="text-3xl font-bold pb-5" style="color: darkolivegreen;">ToDo List Apps</h1>
     </header>
     
-    <main></main>
+    
+    <main>
+        <section class="form-section">
+            <form>
+                <input type="text" class="border rounded p-2" id="todo-input" placeholder="Enter a new todo item">
+                <input type="date" class="border rounded p-2" id="todo-date" placeholder="Enter due date">
+        
+            </form>
+            <button type="button" onclick="addTodo();" class="border rounded p-2 bg-[#1B4332] text-white">AddTodo</button>
+            
+        </section>
 
-    <footer></footer>
+         <section class="flex pt-2 justify-between">
+            <!-- Filter Options -->
+            <button type="button" onclick="filterTodosAZ();" class="border rounded p-2 bg-[#C44900] text-white">Filter A-Z</button>
 
-    <script src="js\script.js"></script>
+            <!-- Clear All Button -->
+            <button onclick="clearTodos();" class="border rounded p-2 bg-[#9B2226] text-white">Clear Todos</button>
+        </section>
+
+        <section class="pt-2">
+            <header>
+                <h1 class="text-2xl font-semibold">List of Todos</h1>
+                <div class="w-full border-b-2 border-[#2D5A27]"></div>
+            </header>
+
+            <ul class="pt-2" id="todo-list">
+                <!-- Todo items will be dynamically added here -->
+                <li>No todos available</li> 
+            </ul>
+        </section>
+    </main>
+
+    <footer class="pt-5">
+        <p>&copy; 2025 Todo List Yuni Apps</p>
+    </footer>
+
+    <script src="js/script.js"></script>    
 </body>
 </html>
